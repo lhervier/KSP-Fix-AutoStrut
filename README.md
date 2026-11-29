@@ -1,5 +1,12 @@
 # Auto Strut Fix
 
+> [!IMPORTANT]
+> **This mod is no longer maintained here.** It has been merged into **[No More Workarounds](https://github.com/lhervier/KSP-Fix-NoMoreWorkarounds)**,
+> a single pack of fixes for KSP 1.12: this fix now lives in [its documentation](https://github.com/lhervier/KSP-Fix-NoMoreWorkarounds/tree/main/docs/off-rails/auto-strut).
+>
+> If you installed it, remove its `GameData/KSPFixAutoStrut` folder before installing No More Workarounds,
+> or its patches would be applied twice.
+
 **⚠️ Work in progress.** This is an active investigation, not a finished mod. The figures, the code and the conclusions on this page can still change, and several questions are still open — they are listed in [Work in progress](#work-in-progress).
 
 A fix for stock KSP 1.12, kept as small as possible: one Harmony patch, in one short source file. It is a
